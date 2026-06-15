@@ -275,17 +275,3 @@ Kết quả đạt được:
 - SNS gửi email cảnh báo thành công.
 
 Hệ thống hoạt động đúng theo yêu cầu bài lab và giúp tăng khả năng giám sát, phát hiện sớm các rủi ro liên quan đến việc sử dụng AWS Root Account.
-
----
-
-# 6. Dọn dẹp tài nguyên
-
-Sau khi hoàn tất kiểm thử:
-
-```bash
-terraform destroy
-```
-
-### Minh chứng
-
-![Terraform Destroy](images/14-terraform-destroy.png)
